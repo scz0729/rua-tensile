@@ -1,0 +1,36 @@
+{
+  "base": [
+    "Rohr",
+    "Scheibe"
+  ],
+  "shoulder": [
+    "verbindung",
+    "Scheibe",
+    "blau"
+  ],
+  "upper_arm": [
+    "verbindung",
+    "Scheibe",
+    "blau",
+    "Rohr"
+  ],
+  "forearm": [
+    "blau",
+    "Rohr",
+    "verbindung"
+  ],
+  "wrist_1": [
+    "Scheibe",
+    "verbindung",
+    "blau"
+  ],
+  "wrist_2": [
+    "Scheibe",
+    "verbindung",
+    "blau"
+  ],
+  "wrist_3": [
+    "Rohr",
+    "SWMaterial"
+  ]
+}

@@ -1,0 +1,19 @@
+# Python / Virtual Environments
+.venv/
+.venv*/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Simulation Outputs & Large Artifacts
+tensile/runs/
+tensile/T01/runs/
+MUJOCO_LOG.TXT
+*.mp4
+*.npy
+*.npz
+
+# Local & OS
+.DS_Store
+.env
+*.key

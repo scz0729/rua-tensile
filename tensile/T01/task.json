@@ -1,0 +1,41 @@
+{
+  "protocol": "T01",
+  "version": "0.2.0",
+  "created_at": "2026-12-16T01:08:31-05:00",
+  "scope": "simulation_only",
+  "scene": "uniaxial_series_v1",
+  "start_condition": "clamped_unloaded_no_slip",
+  "specimen_mm": {
+    "overall": 150.0, "tab_width": 25.0, "thickness": 2.0,
+    "narrow_length": 33.0, "narrow_width": 6.0,
+    "inside_radius": 25.0, "outside_radius": 14.0,
+    "grip_each_end": 25.0, "gauge": 25.0
+  },
+  "model": {
+    "law": "incompressible_neo_hookean_1d",
+    "nominal_stress_at_stretch_2_MPa": 0.06894757293168,
+    "quadrature_order": 32,
+    "rate_dependent": false
+  },
+  "target": {
+    "quantity": "gauge_length_mm",
+    "interpolation": "linear",
+    "time_s": [0, 30, 40, 70],
+    "gauge_mm": [25, 50, 50, 25],
+    "sample_hz": 10
+  },
+  "controller": "replay_nominal_grip_motion",
+  "cases": [
+    {"id":"reference",   "gauge_mu_scale":1.0, "outside_mu_scale":1.0},
+    {"id":"local_stiff", "gauge_mu_scale":2.0, "outside_mu_scale":1.0},
+    {"id":"all_stiff",   "gauge_mu_scale":2.0, "outside_mu_scale":2.0}
+  ],
+  "criteria": {
+    "strain_rmse_max": 0.005,
+    "hold_abs_strain_error_max": 0.01,
+    "require_all_samples": true,
+    "time_tolerance_s": 1e-8,
+    "numerical_force_abs_tolerance_N": 1e-8,
+    "physical_force_tolerance_N": null
+  }
+}

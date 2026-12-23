@@ -1,0 +1,1 @@
+https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/c78175e250ba36b0c131b8886bdce64eb77bb22a/universal_robots_ur5e/

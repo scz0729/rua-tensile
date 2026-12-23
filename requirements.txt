@@ -1,0 +1,12 @@
+glfw==2.11.1
+imageio-ffmpeg==0.8.2
+mujoco==4.0.1
+mujoco-core==4.0.1
+mujoco-studio==4.0.1
+mujoco-studio-wasm==4.0.1
+numpy==2.5.5
+pillow==13.0.0
+PyOpenGL==4.0.0
+PyYAML==6.0.5
+scipy==1.18.1
+websockets==17.4
